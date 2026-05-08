@@ -1,0 +1,232 @@
+/* =========================
+   LARGE DEVICES
+========================= */
+@media (max-width: 1200px) {
+  h1 {
+    font-size: 45px !important;
+  }
+
+  h2 {
+    font-size: 40px !important;
+  }
+
+  .container {
+    padding: 0 24px;
+  }
+}
+
+/* =========================
+   TABLET
+========================= */
+@media (max-width: 992px) {
+  .nav-wrap {
+    gap: 20px;
+  }
+
+  .nav-links {
+    gap: 18px !important;
+  }
+
+  .hero-grid,
+  .about-grid,
+  .contact-grid {
+    grid-template-columns: 1fr !important;
+    gap: 40px !important;
+  }
+
+  .hero-content,
+  .about-content,
+  .form-side {
+    text-align: center;
+  }
+
+  .hero-buttons {
+    justify-content: center;
+  }
+
+  .stats {
+    justify-content: center;
+  }
+
+  .practice-grid,
+  .testimonial-grid,
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+
+  .about-image,
+  .hero-image {
+    max-width: 600px;
+    margin: 0 auto;
+  }
+}
+
+/* =========================
+   MOBILE
+========================= */
+@media (max-width: 768px) {
+  .navbar {
+    padding: 14px 0 !important;
+  }
+
+  .nav-wrap {
+    flex-wrap: wrap;
+    justify-content: center !important;
+    gap: 16px;
+  }
+
+  .logo {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .nav-links {
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 14px !important;
+  }
+
+  .nav-actions {
+    width: 100%;
+    justify-content: center;
+  }
+
+  h1 {
+    font-size: 42px !important;
+    line-height: 1.45 !important;
+  }
+
+  h2 {
+    font-size: 34px !important;
+    line-height: 1.35 !important;
+  }
+
+  p {
+    font-size: 16px !important;
+  }
+
+  .hero,
+  .about,
+  .practice,
+  .testimonials,
+  .contact {
+    padding: 70px 0 !important;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .hero-buttons .primary-btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .hero-buttons .primary-btn + .primary-btn {
+    margin-left: 0 !important;
+    margin-top: 12px;
+  }
+
+  .practice-grid,
+  .testimonial-grid,
+  .footer-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  .stats {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .contact-form .row {
+    flex-direction: column;
+  }
+
+  .footer {
+    text-align: center;
+  }
+
+  .footer a {
+    display: inline-block;
+  }
+
+  .whatsapp-float {
+    width: 56px !important;
+    height: 56px !important;
+    right: 16px !important;
+    bottom: 16px !important;
+  }
+}
+
+/* =========================
+   SMALL MOBILE
+========================= */
+@media (max-width: 480px) {
+  .container {
+    padding: 0 18px;
+  }
+
+  h1 {
+    font-size: 34px !important;
+  }
+
+  h2 {
+    font-size: 28px !important;
+  }
+
+  .logo h3 {
+    font-size: 14px !important;
+  }
+
+  .logo span {
+    font-size: 11px !important;
+  }
+
+  .logo-box {
+    width: 38px !important;
+    height: 38px !important;
+    font-size: 18px !important;
+  }
+
+  .lang-switch {
+    width: 108px !important;
+    height: 40px !important;
+  }
+
+  .lang-slider {
+    width: 46px !important;
+    height: 30px !important;
+  }
+
+  .lang-slider.hindi {
+    transform: translateX(52px) !important;
+  }
+
+  .theme-toggle {
+    width: 52px !important;
+    height: 40px !important;
+  }
+
+  .theme-thumb {
+    width: 30px !important;
+    height: 30px !important;
+  }
+
+  .theme-thumb.light {
+    transform: translateX(14px) !important;
+  }
+
+  .badge {
+    font-size: 12px !important;
+    padding: 10px 12px !important;
+  }
+
+  .practice-card,
+  .testimonial-card,
+  .info-card,
+  .stat-card {
+    padding: 20px !important;
+  }
+}
