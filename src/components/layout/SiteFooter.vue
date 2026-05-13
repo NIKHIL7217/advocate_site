@@ -1,89 +1,3 @@
-<!-- <template>
-  <footer class="footer">
-    <div class="container footer-grid">
-      <div>
-        <h3>{{ t.brand.name }}</h3>
-        <p>
-          {{ t.hero.subtitle }}
-        </p>
-      </div>
-
-      <div>
-        <h4>Quick Links</h4>
-        <a href="#home">{{ t.navbar.home }}</a>
-        <a href="#about">{{ t.navbar.about }}</a>
-        <a href="#practice">{{ t.navbar.practiceAreas }}</a>
-        <a href="#contact">{{ t.navbar.contact }}</a>
-      </div>
-
-      <div>
-        <h4>{{ t.practiceAreas.title }}</h4>
-        <a href="#practice">{{ t.practiceAreas.areas[0].title }}</a>
-        <a href="#practice">{{ t.practiceAreas.areas[1].title }}</a>
-        <a href="#practice">{{ t.practiceAreas.areas[2].title }}</a>
-        <a href="#practice">{{ t.practiceAreas.areas[3].title }}</a>
-      </div>
-
-      <div>
-        <h4>{{ t.officeInfo.heading }}</h4>
-        <a :href="`tel:${t.contact.phone}`">{{ t.contact.phone }}</a>
-        <a :href="`mailto:${t.contact.email}`">{{ t.contact.email }}</a>
-        <a href="#contact">{{ t.contact.address }}</a>
-      </div>
-    </div>
-
-    <div class="footer-bottom">
-      Copyright 2026 {{ t.brand.name }}. Professional legal services.
-    </div>
-  </footer>
-</template>
-
-<script setup>
-import { useI18n } from '../../i18n'
-
-const { t } = useI18n()
-</script>
-
-<style scoped>
-.footer {
-  padding-top: 50px;
-  border-top: 1px solid rgba(255,255,255,0.05);
-  background: var(--footer-bg);
-}
-
-.footer-grid {
-  display: grid;
-  grid-template-columns: 1.3fr 1fr 1fr 1fr;
-  gap: 30px;
-  padding-bottom: 40px;
-}
-
-.footer h3,
-.footer h4 {
-  margin-bottom: 16px;
-}
-
-.footer p,
-.footer a {
-  color: var(--muted);
-  line-height: 1.8;
-  display: block;
-  margin-bottom: 8px;
-  transition: var(--transition);
-}
-
-.footer a:hover {
-  color: var(--gold);
-}
-
-.footer-bottom {
-  text-align: center;
-  padding: 20px;
-  border-top: 1px solid rgba(255,255,255,0.05);
-  color: var(--muted);
-  font-size: 14px;
-}
-</style> -->
 <template>
   <footer class="footer">
     <div class="container">
@@ -155,7 +69,6 @@ const { t } = useI18n();
   display: grid;
   grid-template-columns: 1.2fr 0.8fr 0.9fr 1fr;
   gap: 30px;
-  /* padding-bottom: 36px; */
 }
 
 .brand {

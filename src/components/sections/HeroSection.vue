@@ -1,104 +1,3 @@
-<!-- <script setup>
-import PrimaryButton from '../common/PrimaryButton.vue'
-import { useI18n } from '../../i18n'
-
-const { t } = useI18n()
-</script>
-
-<template>
-  <section id="home" class="hero">
-    <div class="container hero-grid">
-      <div class="hero-content">
-          <span class="tag">{{ t.hero.overline }}</span>
-          <h1>{{ t.hero.title }}</h1>
-          <p>{{ t.hero.subtitle }}</p>
-
-          <PrimaryButton href="#contact">
-            Book a Consultation
-          </PrimaryButton>
-
-          <PrimaryButton href="#practice" variant="outline">
-            View Practice Areas
-          </PrimaryButton>
-      </div>
-      <div class="hero-image">
-        <img src="../../assets/images/image.png" alt="Lawyer" />
-        <div class="badge">
-          {{ t.brand.location }} <br />
-          <span>{{ t.brand.title }}</span>
-        </div>
-      </div>
-    </div>
-  </section>
-</template>
-
-<style scoped>
-.hero {
-  padding-top: 20px;
-  background: var(--bg-soft);
-  transition: background 0.35s ease;
-}
-.hero-grid {
-  display: grid;
-  grid-template-columns: 1.1fr 0.9fr;
-  gap: 50px;
-  align-items: center;
-}
-.tag {
-  color: var(--gold);
-  font-size: 14px;
-  font-weight: bold;
-}
-h1 {
-  font-size: 68px;
-  line-height: 1.05;
-  margin: 16px 0;
-  max-width: 700px;
-}
-p {
-  color: var(--muted);
-  font-size: 18px;
-  line-height: 1.7;
-  max-width: 620px;
-}
-.hero-buttons {
-  display: flex;
-  align-items: center;
-  gap: 16px;
-  margin-top: 34px;
-}
-button {
-  padding: 14px 24px;
-  border-radius: 10px;
-  cursor: pointer;
-}
-.primary {
-  background: var(--gold);
-  color: #111;
-  border: none;
-}
-.secondary {
-  background: transparent;
-  border: 1px solid var(--gold);
-  color: white;
-}
-.hero-image {
-  position: relative;
-}
-.hero-image img {
-  width: 100%;
-  border-radius: 20px;
-}
-.badge {
-  position: absolute;
-  bottom: 20px;
-  left: 20px;
-  background: rgba(10,15,28,0.9);
-  padding: 12px 16px;
-  border-radius: 12px;
-  font-size: 14px;
-}
-</style> -->
 <template>
   <section id="home" class="hero">
     <div class="hero-overlay"></div>
@@ -170,19 +69,8 @@ const { t } = useI18n()
 </script>
 
 <style scoped>
-/* .hero {
-  position: relative;
-  padding: 90px 0 0;
-  background:
-    linear-gradient(90deg, rgba(7,16,34,0.96) 0%, rgba(7,16,34,0.88) 48%, rgba(7,16,34,0.42) 100%),
-    url('../../assets/images/image3.png') center/cover no-repeat;
-  overflow: hidden;
-} */
 .hero {
   position: relative;
-  /* padding: clamp(72px, 9vw, 110px) 0 clamp(48px, 7vw, 84px); */
-  /* padding-top: 45px; */
-
   overflow: hidden;
 
   background:
@@ -235,7 +123,6 @@ const { t } = useI18n()
   display: grid;
   grid-template-columns: minmax(0, 1.05fr) minmax(320px, 0.95fr);
   gap: clamp(32px, 5vw, 60px);
-  /* align-items: center; */
   align-items: end;
   min-height: min(720px, calc(90vh - 90px));
 }
@@ -308,23 +195,9 @@ const { t } = useI18n()
   justify-content: center;
 }
 
-/* .hero-image-wrap {
-  width: 100%;
-  max-width: 520px;
-  border-radius: 28px;
-  overflow: hidden;
-  position: relative;
-}
-
-.hero-image-wrap img {
-  width: 100%;
-  display: block;
-} */
-
 .hero-image-wrap {
   width: 100%;
   max-width: 520px;
-  /* aspect-ratio: 4 / 5; */
   border-radius: 28px;
   overflow: hidden;
   position: relative;
@@ -335,9 +208,7 @@ const { t } = useI18n()
   width: 110%;
   height: 100%;
   display: block;
-  /* object-fit: cover; */
   object-fit: contain;
-  /* object-position: center top; */
   object-position: bottom center;
 }
 
@@ -469,7 +340,6 @@ const { t } = useI18n()
 
 @media (max-width: 768px) {
   .hero {
-    /* padding: 64px 0 56px !important; */
     padding: 64px 0 0 !important;
     background-position: 68% center;
   }
@@ -519,7 +389,6 @@ const { t } = useI18n()
 
 @media (max-width: 480px) {
   .hero {
-    /* padding: 56px 0 48px !important; */
     padding: 56px 0 0 !important;
   }
 

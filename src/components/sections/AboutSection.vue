@@ -1,102 +1,3 @@
-<!-- <template>
-  <section id="about" class="about">
-    <div class="container about-grid">
-      <div class="about-image">
-        <img src="../../assets/images/image2.png" alt="Lawyer in Court" />
-      </div>
-
-      <div class="about-content">
-        <span class="tag">{{ t.about.overline }}</span>
-        <h2>{{ t.about.title }}</h2>
-        <p>{{ t.about.para2 }}</p>
-
-        <div class="stats">
-          <StatCard
-            v-for="(stat, index) in t.about.stats"
-            :key="index"
-            :value="stat.value"
-            :label="stat.label"
-          />
-        </div>
-
-        <ul>
-          <li v-for="(point, index) in t.about.points" :key="index">
-            {{ point }}
-          </li>
-        </ul>
-      </div>
-    </div>
-  </section>
-</template>
-
-<script setup>
-import StatCard from '../common/StatCard.vue'
-import { useI18n } from '../../i18n'
-
-const { t } = useI18n()
-</script>
-
-<style scoped>
-.about {
-  padding: 40px 0;
-  background: var(--bg);
-  transition: background 0.35s ease;
-}
-
-.about-grid {
-  display: grid;
-  grid-template-columns: 0.9fr 1.1fr;
-  gap: 50px;
-  align-items: center;
-}
-
-.about-image img {
-  width: 100%;
-  border-radius: 20px;
-}
-
-.tag {
-  color: var(--gold);
-  font-size: 14px;
-  font-weight: bold;
-}
-
-.about-content h2 {
-  font-size: 46px;
-  line-height: 1.2;
-  margin: 14px 0 18px;
-}
-
-.about-content p {
-  color: var(--muted);
-  line-height: 1.8;
-}
-
-.stats {
-  display: flex;
-  gap: 16px;
-  margin: 28px 0;
-  flex-wrap: wrap;
-}
-
-ul {
-  list-style: none;
-}
-
-ul li {
-  color: var(--text);
-  margin-bottom: 12px;
-  position: relative;
-  padding-left: 22px;
-}
-
-ul li::before {
-  content: "•";
-  color: var(--gold);
-  position: absolute;
-  left: 0;
-}
-</style> -->
 <template>
   <section id="about" class="about">
     <div class="container">
@@ -211,9 +112,6 @@ const principles = computed(() => [
 
 /* TOP */
 .about-top {
-  /* display: grid;
-  grid-template-columns: 1fr 0.7fr; */
-
   display: block;
   margin-bottom: 40px;
   gap: 30px;
@@ -228,13 +126,6 @@ const principles = computed(() => [
   font-weight: 700;
   margin-bottom: 12px;
 }
-
-/* .about-intro h2 {
-  font-size: 50px;
-  line-height: 1.45;
-  max-width: 680px;
-  margin-bottom: 18px;
-} */
 
 .about-intro h2 {
 
@@ -291,7 +182,6 @@ const principles = computed(() => [
   display: grid;
   grid-template-columns: 0.5fr 1.05fr;
   gap: 40px;
-  /* align-items: center; */
 }
 
 .about-visual {
@@ -402,13 +292,6 @@ const principles = computed(() => [
   font-size: 14px;
 }
 
-/* .about-points {
-  display: flex;
-  justify-content: space-between;
-  gap: 18px;
-  flex-wrap: wrap;
-  padding-top: 18px;
-} */
  .about-points {
 
   display: grid;
@@ -420,26 +303,14 @@ const principles = computed(() => [
   padding-top: 18px;
 }
 
-/* .about-points span {
-  color: var(--heading);
-  position: relative;
-  padding-left: 18px;
-} */
-
 .about-points span {
 
   color: var(--heading);
 
   position: relative;
-
-  /* padding-left: 18px; */
   padding-left: 14px;
 
   text-align: center;
-
-  /* display:flex;
-
-  justify-content:center; */
   display:inline-block;
 }
 
@@ -451,7 +322,6 @@ const principles = computed(() => [
   background: var(--gold);
   position: absolute;
   left: 80px;
-  /* top: 8px; */
   top: 50%;
   transform: translateY(-50%);
 }
@@ -486,10 +356,6 @@ const principles = computed(() => [
   .about {
     padding: 80px 0;
   }
-
-  /* .about-intro h2 {
-    font-size: 38px;
-  } */
   .about-intro h2 {
 
   font-size: 34px;
@@ -501,10 +367,6 @@ const principles = computed(() => [
     grid-template-columns: 1fr;
   }
 
-  /* .about-points {
-    flex-direction: column;
-    align-items: flex-start;
-  } */
    .about-points {
 
   grid-template-columns: 1fr;
