@@ -146,7 +146,7 @@ const { t } = useI18n();
 
 <style scoped>
 .footer {
-  padding-top: 50px;
+  padding-top: 30px;
   background: var(--footer-bg);
   border-top: 1px solid rgba(255, 255, 255, 0.05);
 }

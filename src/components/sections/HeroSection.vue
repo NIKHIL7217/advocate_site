@@ -237,7 +237,7 @@ const { t } = useI18n()
   gap: clamp(32px, 5vw, 60px);
   /* align-items: center; */
   align-items: end;
-  min-height: min(720px, calc(100vh - 90px));
+  min-height: min(720px, calc(90vh - 90px));
 }
 
 /* LEFT */
